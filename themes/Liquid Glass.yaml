@@ -259,6 +259,19 @@ Liquid Glass:
     ha-input:focus-within::part(wa-base) {
       box-shadow: inset 0 0 0 1.5px var(--primary-color);
     }
+    /* search-card: even inset around the field instead of 90% width,
+       5px padding and the input's bottom spacing */
+    :host(search-card) #searchContainer {
+      width: auto;
+      margin: 0;
+      padding: 8px;
+    }
+    :host(search-card) #searchTextFieldContainer {
+      padding: 0;
+    }
+    :host(search-card) ha-input {
+      --ha-input-padding-bottom: 0;
+    }
 
     /* Energy dashboard */
     .mdc-data-table,
